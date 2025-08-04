@@ -1,0 +1,2 @@
+# Introducing-SYNTHIA-The-Global-Empathy-Interface-Open-Source-Human-First-
+SYNTHIA (SYNthetic Empathy Interface for All) is an open-source project aiming to build humanity’s next great interface: emotional connectivity. From VR prototypes to future neural links, the goal is to create tools that allow people to feel what others feel — to heal, to understand, to connect.  Built around empathy, ethics, and consent. 
